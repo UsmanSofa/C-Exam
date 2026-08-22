@@ -179,13 +179,13 @@ Different loops are used to control the rows, spaces, and numbers required to cr
 Using GCC:
 
 ```bash
-gcc program-1.c -o program-1
+g++ program-1.c
 ```
 
 Run:
 
 ```bash
-program-1
+.\a.exe
 ```
 
 For the other programs, replace the filename accordingly.
